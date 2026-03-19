@@ -221,3 +221,5 @@ Compare accuracy, recall, and precision by describing the interpretation of each
 ## Deliverables
 1. A GitHub link of the code of the three tasks
 2. Report about the discussion part and the results of the tasks
+#   S O F E 3 9 8 0 U - L a b 4  
+ 
